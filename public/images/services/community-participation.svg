@@ -1,0 +1,28 @@
+<svg width="600" height="420" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="420" rx="40" fill="url(#paint0_linear)"/>
+  <circle cx="475" cy="102" r="84" fill="url(#paint1_radial)"/>
+  <circle cx="131" cy="322" r="96" fill="url(#paint2_radial)"/>
+  <rect x="88" y="88" width="424" height="244" rx="32" fill="white" fill-opacity="0.72"/>
+  <rect x="128" y="126" width="344" height="164" rx="28" fill="#F7FBFF"/>
+  <circle cx="213" cy="183" r="28" fill="#B7DAFF"/>
+  <circle cx="301" cy="169" r="36" fill="#D8F2E6"/>
+  <circle cx="391" cy="187" r="28" fill="#C7E4FF"/>
+  <path d="M176 244C176 224.67 191.67 209 211 209H215C234.33 209 250 224.67 250 244V255H176V244Z" fill="#D9ECFF"/>
+  <path d="M258 255V242C258 219.909 275.909 202 298 202H304C326.091 202 344 219.909 344 242V255H258Z" fill="#CAEAD9"/>
+  <path d="M354 244C354 224.67 369.67 209 389 209H393C412.33 209 428 224.67 428 244V255H354V244Z" fill="#DDEEFF"/>
+  <path d="M214 141L221 154L236 156L225 167L228 183L214 176L200 183L203 167L192 156L207 154L214 141Z" fill="#4D6881"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="40" y1="28" x2="556" y2="396" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FAFDFF"/>
+      <stop offset="1" stop-color="#EEF8F5"/>
+    </linearGradient>
+    <radialGradient id="paint1_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(475 102) rotate(90) scale(84)">
+      <stop stop-color="#CAE4FF"/>
+      <stop offset="1" stop-color="#CAE4FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="paint2_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(131 322) rotate(90) scale(96)">
+      <stop stop-color="#D4F0E1"/>
+      <stop offset="1" stop-color="#D4F0E1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

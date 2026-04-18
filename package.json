@@ -1,0 +1,36 @@
+{
+  "name": "feza",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "seed:portal-demo": "node --env-file=.env.local scripts/seed-portal-demo.mjs",
+    "seed:portal-admin": "node --env-file=.env.local scripts/seed-portal-admin.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "framer-motion": "^12.38.0",
+    "jose": "^6.2.2",
+    "mongodb": "^7.1.1",
+    "next": "16.2.4",
+    "nodemailer": "^8.0.5",
+    "pdf-lib": "^1.17.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/nodemailer": "^8.0.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.4",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

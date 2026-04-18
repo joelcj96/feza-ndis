@@ -1,0 +1,29 @@
+<svg width="600" height="420" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="420" rx="40" fill="url(#paint0_linear)"/>
+  <circle cx="482" cy="312" r="112" fill="url(#paint1_radial)"/>
+  <circle cx="118" cy="104" r="84" fill="url(#paint2_radial)"/>
+  <rect x="84" y="90" width="432" height="240" rx="34" fill="white" fill-opacity="0.76"/>
+  <rect x="112" y="213" width="376" height="66" rx="28" fill="#E8F3FF"/>
+  <path d="M150 213H446L409 151C400.714 137.095 385.686 128.577 369.5 128.577H236.5C220.314 128.577 205.286 137.095 197 151L150 213Z" fill="#F5FAFF"/>
+  <path d="M178 203L214 151H376L410 203H178Z" fill="#D7ECFF"/>
+  <circle cx="188" cy="289" r="28" fill="#4F6780"/>
+  <circle cx="412" cy="289" r="28" fill="#4F6780"/>
+  <circle cx="188" cy="289" r="14" fill="#E5F5FF"/>
+  <circle cx="412" cy="289" r="14" fill="#E5F5FF"/>
+  <rect x="216" y="154" width="68" height="38" rx="12" fill="white" fill-opacity="0.72"/>
+  <rect x="294" y="154" width="92" height="38" rx="12" fill="#ECF8F1"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="44" y1="28" x2="548" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FDFF"/>
+      <stop offset="1" stop-color="#EEF7F4"/>
+    </linearGradient>
+    <radialGradient id="paint1_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(482 312) rotate(90) scale(112)">
+      <stop stop-color="#D4F2E2"/>
+      <stop offset="1" stop-color="#D4F2E2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="paint2_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(118 104) rotate(90) scale(84)">
+      <stop stop-color="#CAE3FF"/>
+      <stop offset="1" stop-color="#CAE3FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
